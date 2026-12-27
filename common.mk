@@ -471,3 +471,7 @@ PRODUCT_COPY_FILES += \
 
 # Inherit from proprietary files makefile
 $(call inherit-product, vendor/sony/sm8650-common/sm8650-common-vendor.mk)
+
+# Dolby DMS HAL init & VINTF manifest
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/dolby/vendor.dolby.hardware.dms@2.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.hardware.dms@2.0-service.rc

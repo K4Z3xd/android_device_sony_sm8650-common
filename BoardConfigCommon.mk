@@ -285,3 +285,5 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 -include vendor/sony/sm8650-common/BoardConfigVendor.mk
+
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/dolby/vendor.dolby.hardware.dms.xml

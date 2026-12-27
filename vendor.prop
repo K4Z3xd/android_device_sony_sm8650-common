@@ -285,3 +285,5 @@ wifi.aware.interface=wifi-aware0
 # Zygote
 zygote.critical_window.minute=10
 
+# Sony High refresh rate (120Hz) setting
+ro.odm.service.fpscontroller.supported=true
