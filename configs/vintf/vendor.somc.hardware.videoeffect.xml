@@ -1,0 +1,10 @@
+<manifest version="1.0" type="device">
+    <hal format="aidl">
+        <name>vendor.somc.hardware.videoeffect</name>
+        <version>1</version>
+        <interface>
+            <name>IAidlSwiqi</name>
+            <instance>default</instance>
+        </interface>
+    </hal>
+</manifest>

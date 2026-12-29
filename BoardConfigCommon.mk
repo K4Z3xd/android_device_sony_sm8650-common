@@ -287,3 +287,8 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 -include vendor/sony/sm8650-common/BoardConfigVendor.mk
 
 DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/dolby/vendor.dolby.hardware.dms.xml
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/vintf/vendor.somc.hardware.videoeffect.xml
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/vintf/vendor.semc.hardware.aidlcharge-somc.xml
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/vintf/vendor.semc.hardware.aidlthermal-service.xml
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/vintf/vendor.somc.hardware.perfagent-somc.xml
+DEVICE_MANIFEST_FILE += device/sony/sm8650-common/configs/vintf/vendor.somc.hardware.aidlsuperstamina.xml
