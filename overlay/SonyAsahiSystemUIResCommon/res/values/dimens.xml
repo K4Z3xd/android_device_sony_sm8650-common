@@ -24,4 +24,17 @@
          burn-in on status bar and navigation bar. -->
     <dimen name="horizontal_max_shift">4.0dp</dimen>
 
+    <!-- Increase status bar system icons (signal, Wi-Fi, battery) by +20% without changing global DPI -->
+    <dimen name="status_bar_composable_battery_icon_height">18sp</dimen>
+    <dimen name="status_bar_battery_icon_height">15.6sp</dimen>
+    <dimen name="status_bar_battery_icon_width">9.4sp</dimen>
+    <dimen name="status_bar_battery_unified_icon_width">24.7sp</dimen>
+    <dimen name="status_bar_battery_unified_icon_height">14.4sp</dimen>
+    <dimen name="status_bar_wifi_signal_size">18sp</dimen>
+    <dimen name="status_bar_wifi_signal_height_updated">14.4sp</dimen>
+    <dimen name="status_bar_mobile_signal_size">18sp</dimen>
+    <dimen name="status_bar_mobile_signal_size_updated">14.4sp</dimen>
+    <dimen name="status_bar_icon_drawing_size">18dp</dimen>
+    <item name="status_bar_icon_scale_factor" format="float" type="dimen">1.2</item>
+
 </resources>
